@@ -1,0 +1,3 @@
+[settings]
+python.uv_venv_auto = "source"
+minimum_release_age = "0s"
