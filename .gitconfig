@@ -1,0 +1,7 @@
+[push]
+	default = current
+	autoSetupRemote = true
+[pull]
+	rebase = true
+[delta]
+	syntax-theme = GitHub
