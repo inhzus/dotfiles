@@ -5,3 +5,5 @@
 	rebase = true
 [delta]
 	syntax-theme = GitHub
+[alias]
+    release = "!f() { [ -n \"$1\" ] || { echo \"usage: git release vX.Y.Z\" >&2; return 1; }; git fetch origin main && git tag \"$1\" origin/main && git push origin \"$1\"; }; f"
